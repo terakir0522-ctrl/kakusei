@@ -1,0 +1,80 @@
+{
+  "labels_in_order": [
+    "ドローンのプロペラ音のみ",
+    "エンジン音＋ドローンのプロペラ音"
+  ],
+  "unit_seconds": 0.5,
+  "scene_seconds": 4,
+  "template_pairs": 40,
+  "classifier_training_pairs": 80,
+  "test_pairs": 40,
+  "template_halfseconds_per_source_type": 320,
+  "classifier_training_counts": [
+    640,
+    640
+  ],
+  "additional_recordings": [],
+  "confusion_rows_true_cols_predicted": [
+    [
+      295,
+      25
+    ],
+    [
+      36,
+      284
+    ]
+  ],
+  "synthetic_test_accuracy": 0.9046875,
+  "by_engine_relative_to_drone_db": {
+    "-18": [
+      [
+        63,
+        1
+      ],
+      [
+        20,
+        44
+      ]
+    ],
+    "-12": [
+      [
+        54,
+        10
+      ],
+      [
+        8,
+        56
+      ]
+    ],
+    "-6": [
+      [
+        64,
+        0
+      ],
+      [
+        8,
+        56
+      ]
+    ],
+    "0": [
+      [
+        53,
+        11
+      ],
+      [
+        0,
+        64
+      ]
+    ],
+    "6": [
+      [
+        61,
+        3
+      ],
+      [
+        0,
+        64
+      ]
+    ]
+  }
+}
